@@ -1,0 +1,34 @@
+{
+  "log": {
+    "level": "info",
+    "json": false
+  },
+  "service": {
+    "rtp_listen_ip": "0.0.0.0",
+    "rtp_listen_port": 40000,
+    "control_listen_ip": "127.0.0.1",
+    "control_listen_port": 9900,
+    "worker_threads": 4,
+    "srtp_enabled": false,
+    "srtp_master_key_hex": ""
+  },
+  "resource": {
+    "max_calls": 2000,
+    "max_conferences": 500,
+    "max_participants_per_conf": 64,
+    "rtp_port_range_start": 40000,
+    "rtp_port_range_end": 49999
+  },
+  "media": {
+    "frame_ms": 20,
+    "sample_rate_hz": 8000,
+    "channels": 1,
+    "playout_delay_ms": 60,
+    "payload_bytes_per_frame": 320,
+    "max_plc_frames": 3,
+    "plc_attenuation": 0.7
+  },
+  "telemetry": {
+    "publish_interval_ms": 2000
+  }
+}
